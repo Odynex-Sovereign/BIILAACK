@@ -1,0 +1,17 @@
+{
+  "platform": "BIILAACK-Edge-HIL-v1",
+  "owner": "Odynex Axis Logistics LLC",
+  "thermal_control": {
+    "coolant_medium": "Ferrotec-EMG-Series-Ferrofluid",
+    "actuation_mode": "Ultrasonic-Piezoelectric-Acoustic-Streaming",
+    "ultrasonic_frequency_mhz": 1.8,
+    "max_junction_temp_c": 75.0,
+    "pump_moving_parts": 0
+  },
+  "power_harvesting": {
+    "solar_cell_type": "Triple-Junction-GaAs",
+    "target_efficiency_pct": 31.5,
+    "mppt_controller": "TI-BQ25570",
+    "low_solar_fallback_precision": "1.58-bit-ternary"
+  }
+}
