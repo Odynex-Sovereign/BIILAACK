@@ -1,24 +1,29 @@
-app = "biilaack"
-primary_region = "iad"
+# fly.toml app configuration file generated for biilaack on 2026-11-29T19:39:02Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'biilaack'
+primary_region = 'iad'
 
 [build]
-  dockerfile = "Dockerfile"
+  dockerfile = 'Dockerfile'
 
 [http_service]
   internal_port = 8080
   force_https = true
-  auto_stop_machines = "stop"
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 0
 
   [[http_service.checks]]
-    interval = "15s"
-    timeout = "5s"
-    grace_period = "15s"
-    method = "GET"
-    path = "/health"
+    interval = '15s'
+    timeout = '5s'
+    grace_period = '15s'
+    method = 'GET'
+    path = '/health'
 
 [[vm]]
-  memory = "1gb"
-  cpu_kind = "shared"
-  cpus= 1
+  memory = '1gb'
+  cpu_kind = 'shared'
+  cpus = 1
