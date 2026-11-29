@@ -13,7 +13,7 @@ app = FastAPI(
 class SimulationRequest(BaseModel):
     dim: int = Field(default=1024, ge=64, le=8192, description="Hidden layer dimension")
     tokens: int = Field(default=64, ge=1, le=2048, description="Number of simulated tokens")
-    entropy_bias: float = Field(default=0.0, ge=0.0, le=20.0, description="Higher bias simulates more predictable tokens (triggers 1.58-bit CIM)")
+    entropy_bias: float = Field(default=0.0, ge=0.0, le=20.0, description="Higher bias simulates predictable tokens (triggers 1.58-bit CIM)")
 
 @app.get("/")
 def root():
