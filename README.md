@@ -1,7 +1,11 @@
 # BIILAACK
 BIILAACK eliminates the AI memory and power wall by fusing 3D-stacked compute-in-memory logic, bidirectional silicon photonics, and dynamic per-token precision. It delivers 4.75x more tokens per megawatt and cuts data center cooling and electricity needs by over 75%, with a ruggedized solar and ferrofluid variant for autonomous edge systems.
 <div align="center">
-
+[![SDK & Benchmark Smoke Test](https://github.com)](https://github.com)
+[![Python 3.11+](https://shields.io)](https://python.org)
+[![PyTorch 2.x](https://shields.io)](https://pytorch.org)
+[![MLIR / LLVM](https://shields.io)](compiler/README.md)
+[![License: Evaluation](https://shields.io)](LICENSE)
 # BIILAACK-Core
 **Bidirectional Interleaved In-Memory Logic, Adaptive Acceleration, Coherent Kernel**
 
