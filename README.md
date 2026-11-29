@@ -25,7 +25,15 @@
 ---
 
 ## 🚀 Overview
+### Architectural Comparison (Target Envelope)
 
+| Metric | Conventional HBM GPU (Copper) | **BIILAACK (3D-CIM + DWDM Photonics)** | Architectural Advantage |
+| :--- | :--- | :--- | :--- |
+| **Weight Data Movement** | Off-die HBM3e → L2 → SRAM | **Zero-Copy In-Memory (3D-CIM)** | Eliminates memory wall fetch energy |
+| **Inter-Node Fabric** | Copper traces + retimers + switches | **Bidirectional Co-Packaged Optics** | Slashes resistive interconnect heat |
+| **Inference Precision** | Static (`FP16` / `FP8` / `INT4`) | **Dynamic Per-Token (`1.58-bit` to `FP16`)** | Entropy-driven bit-width compression |
+| **Throughput Efficiency** | `1.0x` Baseline Tokens / MW | **`4.75x` Target Tokens / MW** | Higher compute density per rack |
+| **Facility Cooling Load** | High liquid/chiller overhead | **`>75%` Reduction** (Pump-free on Edge) | Lower TCO & off-grid edge viability |
 **BIILAACK** eliminates the Von Neumann memory wall and inter-node networking bottlenecks in hyperscale AI inference and autonomous edge systems. By executing matrix math directly inside 3D-stacked memory arrays and linking nodes via full-duplex silicon photonics, BIILAACK is architected to deliver **4.75x higher throughput per megawatt** while reducing cooling and electricity consumption by over **75%**.
 
 This repository hosts the **functional pre-silicon simulator**, **`biilaack-mlir` compiler specifications**, **analytical roofline/Transformer benchmarks**, and **Hardware-in-the-Loop (HIL) validation plans**.
