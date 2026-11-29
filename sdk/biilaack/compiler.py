@@ -28,7 +28,8 @@ class BiilaackCompiledModel(nn.Module):
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         entropy = self._estimate_entropy(x)
         bits = self._select_bitwidth(entropy)
-        self.telemetry["tokens_processed"] += x.shape[0]
+        token_count = x.shape[0] if x.ndim > 1 else 1
+        self.telemetry["tokens_processed"] += token_count
         self.telemetry["precision_bits_used"].append(bits)
         return self.model(x)
 
