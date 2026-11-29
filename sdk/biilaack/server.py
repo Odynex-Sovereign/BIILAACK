@@ -21,8 +21,12 @@ def root():
         "service": "BIILAACK-Core Functional Simulator",
         "status": "online",
         "interactive_docs": "/docs",
-        "simulate_endpoint": "POST /simulate"
+        "simulate_endpoint": "POST /simulate",
     }
+
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
 
 @app.post("/simulate")
 def simulate_workload(req: SimulationRequest):
