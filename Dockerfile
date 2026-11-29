@@ -2,7 +2,6 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-# Install CPU-only PyTorch first to keep image small and fast
 RUN pip install --no-cache-dir torch --index-url https://pytorch.org
 
 COPY pyproject.toml README.md ./
