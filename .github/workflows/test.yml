@@ -15,4 +15,5 @@ jobs:
       - run: pytest
       - run: python benchmarks/run_roofline.py
       - run: python benchmarks/transformer_eval.py
+      - run: python benchmarks/run_cosim.py
       - run: biilaack-cli --dim 1024 --tokens 64
