@@ -1,0 +1,16 @@
+BIILAACK Software & Architecture Evaluation License
+Copyright (c) 2026 Odynex Axis Logistics LLC. All Rights Reserved.
+
+1. GRANT OF EVALUATION LICENSE
+Odynex Axis Logistics LLC ("Licensor") grants you a non-exclusive, non-transferable, 
+revocable license to view, download, and execute the software simulator and documentation 
+in this repository strictly for internal evaluation, research, and benchmarking purposes.
+
+2. RESTRICTIONS & RESERVATION OF RIGHTS
+No commercial use, redistribution, modification for production deployment, or hardware 
+fabrication is permitted without a separate written license agreement from Licensor. 
+All patent, copyright, and trademark rights in the underlying 3D-CIM, optical interconnect, 
+and adaptive precision architectures remain the exclusive property of Licensor.
+
+3. DISCLAIMER
+THIS SOFTWARE AND SPECIFICATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
