@@ -1,8 +1,9 @@
-name: SDK & Benchmark Smoke Test
+name: SDK, Benchmark & RTL Smoke Test
 on: [push, pull_request]
 
 jobs:
-  test:
+  python-sdk-and-benchmarks:
+    name: Python SDK & Thermal-Optical Co-Sim
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,3 +18,13 @@ jobs:
       - run: python benchmarks/transformer_eval.py
       - run: python benchmarks/run_cosim.py
       - run: biilaack-cli --dim 1024 --tokens 64
+
+  rtl-hardware-lint:
+    name: Verilog RTL Lint (Verilator)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Verilator
+        run: sudo apt-get update && sudo apt-get install -y verilator
+      - name: Lint RISC-V Control Plane RTL
+        run: verilator --lint-only -Wall hardware/rtl/biilaack_control_plane.v
