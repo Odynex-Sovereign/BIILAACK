@@ -11,3 +11,5 @@ dependencies = ["torch>=2.0.0"]
 
 [tool.setuptools.packages.find]
 where = ["sdk"]
+[project.scripts]
+biilaack-cli = "biilaack.cli:main"
