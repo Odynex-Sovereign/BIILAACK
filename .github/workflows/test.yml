@@ -9,5 +9,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -e .
+      - run: pip install -e . pytest
+      - run: pytest
       - run: python benchmarks/run_roofline.py
+      - run: python benchmarks/transformer_eval.py
+      - run: biilaack-cli --dim 1024 --tokens 64
